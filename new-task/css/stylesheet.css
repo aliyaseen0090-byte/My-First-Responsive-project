@@ -1,0 +1,729 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+    font-family: 'Rockwell';
+    src: url('fonts/Rockwell.eot');
+    src: url('fonts/Rockwell.eot?#iefix') format('embedded-opentype'),
+        url('fonts/Rockwell.woff2') format('woff2'),
+        url('fonts/Rockwell.woff') format('woff'),
+        url('fonts/Rockwell.ttf') format('truetype'),
+        url('fonts/Rockwell.svg#Rockwell') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display:swap;
+}
+.years-div h2,.years-div h3,.hero h1,.craftsmanship h4,.breath-away h4,.sales-models h3,.latest-technology h1,.latest-technology h3,.government-sec h3,.test,.accurate-sec h1,.led-lights h1,.footer-div h1,.footer-div p{
+    font-family: 'Rockwell';
+    font-weight: 400;
+}
+
+
+.child-icons h3, .after-experience p b,.nav-items li a{
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.latest-technology h5,.government-sec p,form textarea,form input{
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.child-icons p, .after-experience p,.sales-models p,.star-sec-1 p,.star-sec-2 p,.footer-sec .second-p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.about-start h3,.clients-sec h5,.gallery-sec h3{
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+html{
+    scroll-behavior: smooth;
+}
+.cross-icon{
+    display: none;
+}
+
+.main-div{
+    width: 1200px;
+    margin: 0 auto;
+}
+.hero-sec{
+    width: 100%;
+    padding-bottom: 100px;
+    background-image: url('../images/back-img.png');
+    background-size: cover;
+}
+nav{
+    border: 2px;
+    width: 100%;
+    float: right;
+    display:flex;
+    flex-direction: row-reverse;
+}
+.nav-items  li{
+    list-style-type: none;
+    float:left;
+}
+.nav-items li a{
+    text-decoration: none;
+    display: block;
+    text-align: right;
+    color: rgb(255, 255, 255);  
+    padding: 16px;
+}
+.nav-items li a.active{
+    border-bottom: 2px solid yellow;
+}
+.hero{
+    width:100%;
+    text-align: center;
+}
+.hero img{
+    width: 250px;
+    margin-top: 100px;
+}
+.hero h1{
+    color: white;
+    font-size: 50px;
+    margin: 0;
+}
+.craftsmanship{
+    background-image: url('../images/sec2-back.png');
+    background-size:cover;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    font-size: 30px;   
+    color: #4994B5;
+    text-align: center;
+}
+.craftsmanship h4{
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+.icons-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.child-icons p{
+    font-size:12px;
+    color: white;
+}
+.child-icons h3{
+    font-size: 18px;
+    color: #fff;
+}
+.about-sec{
+    background-image: url('../images/experience-sec.png');
+    background-size: cover;
+    padding: 40px 0 80px 0;
+}
+.about-start{
+    display: flex;
+    flex-direction: row;
+    margin:0 auto;
+    width: 403px;
+    color: white;
+}
+.about-start div{
+    width: 151px;
+    height: 1px;
+    background-color: #ffffff;
+    margin-top: 13px;
+}
+.about-start h3{
+    margin: 3px 20px 0 20px;
+}
+.years-div{
+    font-size: 100px;
+    text-align: center;
+    font-size: 100px;
+}
+.years-div h2{
+    color:#D1E21A;
+    margin: 0;
+}
+.years-div h3{
+    color: white;
+    font-size: 80px;
+    margin: 0;
+}
+.after-experience{
+    color: white;
+    text-align:left;
+    padding: 0 12%;
+}
+.breath-away{
+    background-color: #295265;
+    padding:50px 0 20px 0;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.breath-away h4{
+    margin: 0;
+    padding-bottom: 50px;
+}
+.sales-models1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.sales-models{
+    display: flex;
+    flex-direction:column;
+    font-size: 15px;
+    width: 290px;
+}
+.sales-models h3{
+    color: #011E2C;
+    text-align: center;
+}
+.sales-models p{
+    font-size: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+.sales-models img{
+    width: 250px;
+    height: 250px;
+}
+.talented-team{
+    padding:80px 0 250px;
+    background-image: url('../images/talented-team.png');
+    background-size: cover;
+    display:flex ;
+}
+.latest-technology{
+    width: 100%;
+    text-align: center;
+}
+.latest-technology h1{
+    font-size: 50px;
+    color: white;
+    margin-bottom: 0px;
+}
+.latest-technology h2{
+    font-size: 47px;
+    color: white;
+    margin: 0px;
+}
+.latest-technology h3{
+    color: white;
+}
+.latest-technology h5{
+    color: white;
+    font-size: 9px;
+}
+.builders{
+    display:flow-root;
+    background-image: url('../images/brown.png');
+    padding:10px 0 49px 0;
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: center;
+}
+.clients-sec{
+    width: 403px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+}
+.clients-sec div{
+    width: 150px;
+    height: 1px;
+    background-color: #ffffff;
+    margin-top: 15px;
+}
+.clients-sec h5{
+    margin: 10px 20px 0 20px;
+    color: white;
+}
+.government-sec{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    font-size: 20px;
+    padding: inherit;
+}
+.government-sec p{
+    font-size: 10px;
+    width:165px;
+}
+.test{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+.star-sec{
+    display: flex;
+    justify-content: space-evenly;
+    width: 75%;
+    margin: 0 auto;
+}
+.star-sec-1{
+    color: white;
+    font-size: 10px;
+}
+.star-sec-2{
+    color: white;
+    font-size: 10px;
+}
+.gallery{
+    background-color: #013047;
+    padding:30px 0 30px 0;
+}
+.start-gallery{
+    text-align: center;
+    color: white;
+}
+.gallery-sec{
+    display: flex;
+    margin: 0 auto;
+    width: 419px;
+}
+.gallery-sec div{
+    width: 150px;
+    height: 1px;
+    background-color: #ffffff;
+    margin-top: 12px;
+}
+.gallery-sec h3{
+    margin: 3px 20px 0 20px;
+}
+.accurate-sec{
+    margin:50px;
+}
+.gallery-pics li{
+    box-sizing: border-box;
+    padding: 0px 15px 25px;
+}
+.gallery-pics img{
+   width:270px;
+}
+.gallery-pics ul{
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    padding: 0 100px;
+    justify-content: center;
+}
+.led-lights{
+    display: flex;
+    background-image: url('../images/lights-1.png');
+    background-size: cover;
+    padding:71px 0 186px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+}
+.footer-sec{
+    display: flex;
+    background-image: url('../images/footer.png');
+    background-size: cover;
+    padding: 100px 0 200px;
+    justify-content: space-evenly;
+
+}
+.footer-div{
+    color: white;
+}
+.second-p{
+    font-size: 10px;
+}
+form input{
+    height: 40px;
+    background-color: #E6E6E6;
+    border-style: none;
+    margin-top: 15px;
+    padding-left: 20px;
+}
+form textarea{
+    margin-top: 15px;
+    background-color: #E6E6E6;
+    padding:10px 0 0 25px;
+}
+button{
+    background-color: #4994B5;
+    border-radius: 7px;
+    border-style: none;
+    width: 140px;
+    height: 35px;
+    margin-top:10px;
+    float: right;
+}
+
+
+
+
+.mob-menu-icon{
+    width: 30px;
+    height: 25px;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    display: none;
+}
+.mob-menu-icon span{
+    width: 100%;
+    height: 1px;
+    background: #ffffff;
+    display: block;
+    margin-bottom: 9px;
+}
+
+
+.zoom-img{
+        display:none;
+        background-color:#000000c9;
+        text-align: center;
+    }
+    .zoom-img a{
+        font-size: 60px;
+        color: #ffffff;
+        position: absolute;
+        right: 70px;
+        text-decoration: none;
+    }
+    .zoom-img img{
+        width: 450px;
+        padding:100px;
+    }
+    .first-anker{
+        background-color: black;
+    }
+    .gallery-pics .zoom-img{
+        height: 100%;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+    }
+
+
+
+
+
+
+@media screen and (min-width: 769px){
+    .nav-items{display:flex !important;
+    }
+}
+    
+
+@media(max-width:1230px){
+    .main-div{ width: 950px;}
+}
+
+@media(max-width:992px){
+    .main-div{ width: 768px;}
+    .hero img{
+        width: 200px;
+    }
+    .hero h1{
+        font-size: 40px;
+    }
+    .craftsmanship{
+        font-size: 25px;   
+    }
+    .child-icons{
+        width: 160px;
+    }
+    .child-icons p{
+        font-size:11px;
+        color: white;
+    }
+    .child-icons h3{
+        font-size: 12px;
+        color: #fff;
+    }
+    .years-div{
+        font-size: 60px;
+        text-align: center;
+        font-size: 100px;
+    }
+    .years-div h2{
+        font-size: 120px;
+    }
+    .years-div h3{
+        font-size: 60px;
+    }
+    .after-experience{
+        font-size: 13px;
+    }
+    .sales-models{
+        width: 195px;
+    }
+    .sales-models img{
+        width: 200px;
+        height: 200px;
+    }
+    .talented-team{
+        padding:80px 0 250px;
+        background-image: url('../images/talented-team.png');
+        background-size: cover;
+        display:flex ;
+    }
+    .latest-technology h1{
+        font-size: 45px;
+    }
+    .latest-technology h3{
+        font-size: 17px;
+    }
+    .latest-technology h5{
+        font-size: 8px;
+    }
+    .clients-sec{
+        width: 401px;
+    }
+    .test{
+        font-size: 45px;
+    }
+    .star-sec-1{
+        font-size: 9px;
+    }
+    .star-sec-2{
+        color: white;
+        font-size: 9px;
+    }
+    .start-gallery{
+        font-size: 12px;
+    }
+    .gallery-sec{
+        width: 395px;
+    }
+    .gallery-pics li{
+    box-sizing: border-box;
+    padding: 0px 15px 25px;
+    }
+    .gallery-pics img{
+    width:235px;
+    }
+    .gallery-pics ul{
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    padding: 0 100px;
+    justify-content: center;
+    }
+    .led-lights{
+        font-size: 14px;
+    }
+    .footer-sec{
+        display: flex;
+        background-image: url('../images/footer.png');
+        background-size: cover;
+        padding: 100px 50px 200px;
+        justify-content: space-evenly;
+    }
+    .footer-div{
+        font-size: 15px;
+    }
+    form input{
+        width: 304px;
+        margin-left: 40px;
+    }
+    form textarea{
+        width: 299px;
+        margin-left: 40px;
+        height: 100px;
+    }
+    button{
+        margin:20px 0 0 225px;
+    }
+}
+
+
+
+
+@media(max-width:767px){
+    .main-div{ width: 680px;}
+    .nav-items{
+        font-size: 10px;
+    }
+    .hero img{
+        width: 180px;
+    }
+    .hero h1{
+        font-size: 35px;
+    }
+    .craftsmanship{
+        font-size: 20px;   
+    }
+    .icons-div{
+        flex-direction: column;
+        align-items: center;
+    }
+    .child-icons{
+        width: 160px;
+    }
+    .child-icons p{
+        font-size:9px;
+        padding-bottom: 30px;
+    }
+    .child-icons h3{
+        font-size: 11px;
+    }
+    .about-sec{
+        font-size: 12px;
+    }
+    .about-start{
+        width: 380px;
+    }
+    .years-div h2{
+        font-size: 65px;
+    }
+    .years-div h3{
+        font-size: 35px;
+    }
+    .after-experience{
+        font-size: 10px;
+    }
+    .breath-away h4{
+        font-size: 20px;
+    }
+    .sales-models1{
+        flex-direction: column;
+        align-items: center;
+    }
+    .sales-models p{
+        margin: 0;
+    }
+    .sales-models img{
+        padding-bottom: 20px;
+    }
+    .latest-technology h1{
+        font-size: 35px;
+    }
+    .latest-technology h3{
+        font-size: 15px;
+    }
+    .latest-technology h5{
+        font-size: 7px;
+    }
+    .clients-sec{
+        width: 385px;
+        font-size: 15px;
+        margin-top: 20px;
+    }
+    .builders {
+    display: table-footer-group;
+    }
+    .government-sec{
+        flex-direction: column;
+        align-items: center;
+    }
+    .test{
+        font-size: 40px;
+        padding-top: 0;
+    }
+    .star-sec{
+        flex-direction: column;
+        text-align: center;
+        padding: 15%;
+     }
+    .start-gallery{
+        font-size: 10px;
+    }
+    .gallery-sec{
+        width: 385px;
+    }
+    .gallery-pics li{
+    box-sizing: border-box;
+    padding: 0px 15px 25px;
+    }
+    .gallery-pics img{
+       width:230px;
+    }
+    .gallery-pics ul{
+        display: flex;
+        list-style-type: none;
+        flex-wrap: wrap;
+        padding: 0 100px;
+        justify-content: center;
+    }
+    .led-lights{
+        font-size: 12px;
+    }
+    .footer-sec{
+        display: flex;
+        flex-direction: column;
+        background-image: url('../images/footer.png');
+        background-size: cover;
+        padding: 100px 30px 200px;
+        justify-content: space-evenly;
+        text-align: center;
+    }
+    .footer-div{
+        font-size: 10px;
+    }
+    form input{
+        margin-left: 2px;
+    }
+    form textarea{
+        margin-left: 2px;
+        height: 70px;
+    }
+    button{
+        margin:10px 143px 0 0;
+    }
+    .nav-items{ 
+        display: none;
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background:#000000c9;
+    }
+    .nav-items ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100%;
+    }
+    .nav-items li a{ font-size: 20px;}
+    .nav-items ul li{
+        float: none;
+    }
+    .mob-menu-icon{
+        display: block;
+    }
+    .cross-icon{
+        font-size: 36px;
+        color: #fff;
+        position: absolute;
+        top: 12px;
+        right: 30px;
+        text-decoration: none;
+        display: block;
+    }
+    .closeimg{
+        color: #E6E6E6;
+        display: none;
+    }
+    
+    .zoom-img img{
+        width: 400px;
+        height: 300px;
+    }
+    .zoom-img span{
+        font-size: 30px;
+        color: #ffffff;
+
+    }
+}
+
+@media(max-width:700px){
+    .main-div{ width: 100%;}
+}
